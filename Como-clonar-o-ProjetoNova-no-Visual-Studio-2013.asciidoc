@@ -1,14 +1,19 @@
 *Pré-Condições:* Estar com o Visual Studio 2013 instalado. Estar com o git for Visual Studio instalado
 
 Abra o Visual Studio 2013.
+
 Vá em Team > Conect to Team Fundation Server....
+
 Na janela que se abre, clique em Clone.
+
 Cole o seguinte link na caixa amarela : https://github.com/ProjetoNova/grp.git
+
 Escolha um diretorio no seu computador e clique no botão Clone
 
 Aguarde o processo.
 
 Agora só ir em File > Open > Project or Solution.. 
+
 E procurar pela Solução NovaProject no local escolhido.
 
 Tutorial Completedi Sucefuli...
